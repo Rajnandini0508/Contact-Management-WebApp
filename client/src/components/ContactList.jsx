@@ -9,7 +9,7 @@ const ContactList = ({ onEdit }) => {
         if (!window.confirm("Are you sure you want to delete this contact?")) return;
 
         try {
-            await axios.delete(`http://localhost:8000/api/contacts/${id}`);
+            await axios.delete(`https://contact-management-webapp-server.onrender.com/api/contacts/${id}`);
             setContacts(contacts.filter(c => c._id !== id));
         } catch (error) {
             console.error("Delete failed", error);
@@ -22,7 +22,7 @@ const ContactList = ({ onEdit }) => {
 
     const fetchContacts = async () => {
         try {
-            const res = await axios.get("http://localhost:8000/api/contacts");
+            const res = await axios.get("https://contact-management-webapp-server.onrender.com/api/contacts");
             setContacts(res.data);
         } catch (error) {
             console.error("Error fetching contacts:", error);
@@ -41,6 +41,7 @@ const ContactList = ({ onEdit }) => {
             {contacts.length === 0 ? (
                 <p>No contacts found</p>
             ) : (
+            <div className="table-wrapper">
                 <table className="contact-table">
                     <thead>
                         <tr>
@@ -67,6 +68,7 @@ const ContactList = ({ onEdit }) => {
                         ))}
                     </tbody>
                 </table>
+            </div>
             )}
         </div>
     );

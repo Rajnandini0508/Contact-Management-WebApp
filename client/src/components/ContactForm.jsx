@@ -36,12 +36,12 @@ const ContactForm = ({ onSuccess, editData }) => {
     try {
       if (editData) {
         await axios.put(
-          `http://localhost:8000/api/contacts/${editData._id}`,
+          `https://contact-management-webapp-server.onrender.com/api/contacts/${editData._id}`,
           formData
         );
       } else {
         await axios.post(
-          "http://localhost:8000/api/contacts",
+          "https://contact-management-webapp-server.onrender.com/api/contacts",
           formData
         );
       }
