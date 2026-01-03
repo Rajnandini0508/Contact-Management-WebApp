@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #e8f4f8;
+  color: #333;
+}
+
+.layout {
+  min-height: 100vh;
+}
+
+.content {
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: #0B112F;
+  color: white;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.backbtn {
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.backbtn:hover {
+  opacity: 0.7;
+}
+
+.container{
+  margin: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0px 20px rgb(0, 0, 0,0.4);
+}
+
+.page-title {
+  margin-bottom: 15px;
+  font-size: 25px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.contact-table th,
+.contact-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+.contact-table thead {
+  background: #eef2ff;
+}
+
+.contact-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* ---------- ACTION BUTTONS ---------- */
+.action-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.edit-btn {
+  background: #10b981;
+  color: white;
+  margin-right: 6px;
+  box-shadow: 0 0px 10px rgb(0, 0, 0,0.4);
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  box-shadow: 0 0px 10px rgb(0, 0, 0,0.4);
+}
+
+.contact-form {
+  background: white;
+  padding: 20px;
+  max-width: 420px;
+  border-radius: 8px;
+  margin: 60px 30rem;
+  box-shadow: 0 10px 12px rgb(0, 0, 0,0.6);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 10px;
+  background: #343954;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.contact-form button:hover {
+  background: #3E53A0;
+
+}
+
+.home {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.home h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.home p {
+  color: #0e0d0d;
+  margin-bottom: 25px;
+}
+
+.home-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.btn{
+  padding: 12px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  background: #111827;
+  color: white;
+  font-size: 1.1rem;
+  box-shadow: 0 10px 12px rgb(0, 0, 0,0.6);
+}
+
+.btn:hover{
+  background: #182236;
+  transform: scale(1.1);
+}
+
+.hero-image {
+  width: 50%;
+  height: 300px;
+}
