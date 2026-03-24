@@ -7,9 +7,6 @@ The backend is deployed as a Node.js Web Service, and the frontend is deployed a
 🌐 Frontend (Client)
 https://contact-management-webapp-gb7g.onrender.com
 
-🔗 Backend (Server API)
-https://contact-management-webapp-server.onrender.com/
-
 ✨ Features
 
 ➕ Add new contacts
